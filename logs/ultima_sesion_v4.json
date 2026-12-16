@@ -1,0 +1,18 @@
+{
+  "version": "4",
+  "url": "http://127.0.0.1:63800/index.html?version=4&sesion=980da1e6f6bc7d4d",
+  "port": 63800,
+  "pid": 14568,
+  "root": "D:\\Conferencias\\AI Salud\\Tableros_Silvana_Compis_v4\\03_Laboratorio",
+  "instance": "980da1e6f6bc7d4d",
+  "verified_files": {
+    "index.html": "1203118800b0b4f10d910cbdec64ac2b21d8c79e69b4c551a96a6741d5d1be88",
+    "assets/css/style.css": "766ed62987b38432227f3b1cf5cb753b9902b3d96bc0723e3b83f9b513e9895e",
+    "assets/css/tableros.css": "84242ec2c97f8eafe866da7db25a3cf6d90b00ddcdef5611359a6e166a9991ed",
+    "assets/js/charts.js": "592ccda29a7df817390d2b6dbecb837d80cdd95712825ae70f0ea96071d68935",
+    "assets/js/dengue_math.js": "bce937291a7cb1f145331e18f52b86dd6c1da4297c105ca6b1c07c6c28077224",
+    "assets/js/dengue.js": "c4c1381408bd9cb9fc71c93bcd6c0e39c20baad843f142b7919f139abb35801f",
+    "assets/js/tosferina.js": "8b83c3e448ce90c5c0eb7152f1146985f376631c0310501d31f7d1c198bab793",
+    "assets/js/app.js": "18a19a21c369c36b6d0bf5df44535aa4b08e75151c8ef6bce6a29e798683b255"
+  }
+}

@@ -1,0 +1,950 @@
+{
+  "kind": "brote24",
+  "place": "Territorio de práctica",
+  "owner": "Equipo docente",
+  "cut": "2026-10-02T10:00",
+  "version": "1",
+  "source": "Escenario sintético del curso",
+  "background": "El equipo necesita describir lo observado, verificar los datos y organizar las acciones pendientes.",
+  "definition": "Escenario docente: personas que cumplen la definición acordada para el ejercicio. No corresponde a un brote real.",
+  "exposed": 60,
+  "cases": 18,
+  "hospital": 2,
+  "samples": 8,
+  "results": 3,
+  "detection": "2026-10-01T10:00",
+  "findings": "Describir únicamente hechos respaldados por el corte y las tablas.",
+  "actions": "Verificar definición de caso | Equipo de vigilancia | Pendiente\r\nConciliar resultados de laboratorio | Referente de laboratorio | Pendiente\r\nRevisar el borrador | Coordinación del equipo | Pendiente",
+  "hours": 24,
+  "attack": 30,
+  "dengue": {
+    "target": 2025,
+    "territory": "COL",
+    "name": "Colombia · agregados de ocurrencia",
+    "method": "bortman",
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "rows": [
+      {
+        "semana": 1,
+        "observado": 3686,
+        "li": 650.7478573091901,
+        "centro": 1783.1319969982715,
+        "ls": 4882.985343434673,
+        "oe": 2.0671492666863815,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 2,
+        "observado": 4039,
+        "li": 611.4415776933273,
+        "centro": 1737.1469347477357,
+        "ls": 4931.968101466412,
+        "oe": 2.325076779176733,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 3,
+        "observado": 3876,
+        "li": 582.872133518363,
+        "centro": 1759.2454011493476,
+        "ls": 5305.750732555688,
+        "oe": 2.203217355275016,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 4,
+        "observado": 4043,
+        "li": 559.7301905878375,
+        "centro": 1704.192730689948,
+        "ls": 5184.528258697098,
+        "oe": 2.3723842539588693,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 5,
+        "observado": 4042,
+        "li": 586.8103928420865,
+        "centro": 1813.3413050075317,
+        "ls": 5599.163609119403,
+        "oe": 2.2290343184915273,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 6,
+        "observado": 3688,
+        "li": 604.5038178423642,
+        "centro": 1886.5865333051054,
+        "ls": 5883.327754383155,
+        "oe": 1.9548533475106513,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 7,
+        "observado": 3398,
+        "li": 549.3919722906268,
+        "centro": 1778.0796023206378,
+        "ls": 5749.6729580751635,
+        "oe": 1.9110505488984542,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 8,
+        "observado": 3016,
+        "li": 527.324273756152,
+        "centro": 1732.6833570040872,
+        "ls": 5688.040105963833,
+        "oe": 1.740652720999666,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 9,
+        "observado": 2913,
+        "li": 556.4216379578651,
+        "centro": 1795.6615575842602,
+        "ls": 5789.935501404236,
+        "oe": 1.6222433385046777,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 10,
+        "observado": 2843,
+        "li": 501.848098268348,
+        "centro": 1749.1834363957232,
+        "ls": 6090.585255234033,
+        "oe": 1.6253298201005941,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 11,
+        "observado": 2655,
+        "li": 485.98942761436706,
+        "centro": 1731.0488218607375,
+        "ls": 6159.283881326427,
+        "oe": 1.5337522353333106,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 12,
+        "observado": 2569,
+        "li": 477.8062558808369,
+        "centro": 1597.7866064997436,
+        "ls": 5337.523842844525,
+        "oe": 1.607849251927255,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 13,
+        "observado": 2405,
+        "li": 479.58027353927224,
+        "centro": 1552.1827229095215,
+        "ls": 5018.71617140773,
+        "oe": 1.549430981612717,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 14,
+        "observado": 2561,
+        "li": 449.63566155389515,
+        "centro": 1587.444331426201,
+        "ls": 5598.102799231671,
+        "oe": 1.6132849192255652,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 15,
+        "observado": 2495,
+        "li": 463.93381233840563,
+        "centro": 1605.8934086894046,
+        "ls": 5552.707556571619,
+        "oe": 1.5536523074941877,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 16,
+        "observado": 2705,
+        "li": 464.3325962212056,
+        "centro": 1661.5263707887852,
+        "ls": 5938.824452474435,
+        "oe": 1.6280211061085001,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 17,
+        "observado": 2968,
+        "li": 463.29553120741906,
+        "centro": 1615.43844323862,
+        "ls": 5626.607989214999,
+        "oe": 1.8372721117430966,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 18,
+        "observado": 2746,
+        "li": 490.73827944629636,
+        "centro": 1748.7585400957569,
+        "ls": 6225.187947144357,
+        "oe": 1.5702568062081557,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 19,
+        "observado": 2966,
+        "li": 547.5331765386148,
+        "centro": 1830.7256969076132,
+        "ls": 6115.711207668375,
+        "oe": 1.6201225585078343,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 20,
+        "observado": 2700,
+        "li": 560.205020296698,
+        "centro": 1882.0793529672767,
+        "ls": 6317.5248194981705,
+        "oe": 1.4345835077268096,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 21,
+        "observado": 2705,
+        "li": 541.7944013600643,
+        "centro": 1903.023618350225,
+        "ls": 6677.967082474794,
+        "oe": 1.4214221904113975,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 22,
+        "observado": 2452,
+        "li": 562.3475870618496,
+        "centro": 1902.3927985203568,
+        "ls": 6430.028069818286,
+        "oe": 1.2889031129150177,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 23,
+        "observado": 2571,
+        "li": 548.7307928963321,
+        "centro": 1857.321478554526,
+        "ls": 6280.9088220665035,
+        "oe": 1.384251477025345,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 24,
+        "observado": 2370,
+        "li": 466.08429795855193,
+        "centro": 1692.0287888299372,
+        "ls": 6135.679165483994,
+        "oe": 1.4006853876516427,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 25,
+        "observado": 2045,
+        "li": 483.6058191898442,
+        "centro": 1684.9193880687164,
+        "ls": 5864.229162575358,
+        "oe": 1.2137079165217597,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 26,
+        "observado": 1908,
+        "li": 497.93751991349063,
+        "centro": 1615.7906353479802,
+        "ls": 5238.156916886431,
+        "oe": 1.1808460565740864,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 27,
+        "observado": 2144,
+        "li": 522.9018836718827,
+        "centro": 1730.409170617701,
+        "ls": 5721.021259187849,
+        "oe": 1.2390133133856776,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 28,
+        "observado": 2187,
+        "li": 517.3099015999428,
+        "centro": 1724.856762234863,
+        "ls": 5745.719394241519,
+        "oe": 1.2679313713947742,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 29,
+        "observado": 2006,
+        "li": 515.7014638283528,
+        "centro": 1725.969577761574,
+        "ls": 5771.044654986201,
+        "oe": 1.1622452827943814,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 30,
+        "observado": 2006,
+        "li": 495.2960261576221,
+        "centro": 1600.5517682457812,
+        "ls": 5167.222051321764,
+        "oe": 1.2533177869020717,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 31,
+        "observado": 1857,
+        "li": 535.1489558402561,
+        "centro": 1656.0019809074247,
+        "ls": 5120.068566529469,
+        "oe": 1.1213754702047132,
+        "n": 5,
+        "estado": "Entre centro y límite superior"
+      },
+      {
+        "semana": 32,
+        "observado": 1555,
+        "li": 541.2661482132098,
+        "centro": 1577.4211200619666,
+        "ls": 4593.447284727226,
+        "oe": 0.9857862179117484,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 33,
+        "observado": 1452,
+        "li": 555.8190740291186,
+        "centro": 1545.5431621668645,
+        "ls": 4294.463039974824,
+        "oe": 0.9394755420251634,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 34,
+        "observado": 1487,
+        "li": 554.601967546056,
+        "centro": 1554.56440950197,
+        "ls": 4354.241294044963,
+        "oe": 0.9565380442978137,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 35,
+        "observado": 1503,
+        "li": 612.5759793644254,
+        "centro": 1615.5201581838205,
+        "ls": 4257.865258254521,
+        "oe": 0.9303505080925041,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 36,
+        "observado": 1461,
+        "li": 609.8537567601413,
+        "centro": 1613.9231137437405,
+        "ls": 4268.39612704687,
+        "oe": 0.905247584323263,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 37,
+        "observado": 1443,
+        "li": 586.3858756215095,
+        "centro": 1557.3482085296623,
+        "ls": 4133.333561320457,
+        "oe": 0.926575053733409,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 38,
+        "observado": 1308,
+        "li": 656.1324882400272,
+        "centro": 1657.546609126718,
+        "ls": 4185.030829206204,
+        "oe": 0.7891180813848261,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 39,
+        "observado": 1294,
+        "li": 689.9250365841482,
+        "centro": 1631.2609822884606,
+        "ls": 3855.099827375131,
+        "oe": 0.7932513644657126,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 40,
+        "observado": 1279,
+        "li": 683.0605818467699,
+        "centro": 1659.206716975461,
+        "ls": 4028.301521291058,
+        "oe": 0.7708503026864951,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 41,
+        "observado": 1194,
+        "li": 731.8144312961205,
+        "centro": 1670.5242660748477,
+        "ls": 3811.6887964465363,
+        "oe": 0.7147456784961799,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 42,
+        "observado": 1292,
+        "li": 766.453354531767,
+        "centro": 1802.5641476515957,
+        "ls": 4237.49034665935,
+        "oe": 0.7167567388285374,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 43,
+        "observado": 1351,
+        "li": 752.1824225015961,
+        "centro": 1772.8753885251585,
+        "ls": 4176.784557908498,
+        "oe": 0.7620388938468409,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 44,
+        "observado": 1431,
+        "li": 763.2950451578915,
+        "centro": 1804.6474401529688,
+        "ls": 4264.8430128346945,
+        "oe": 0.7929526666320503,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 45,
+        "observado": 1593,
+        "li": 813.7454437977148,
+        "centro": 1856.1261200377087,
+        "ls": 4232.122691242218,
+        "oe": 0.8582390942096311,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 46,
+        "observado": 1712,
+        "li": 797.8847622552279,
+        "centro": 1948.2929783402258,
+        "ls": 4755.309413988503,
+        "oe": 0.8787179438784783,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 47,
+        "observado": 1690,
+        "li": 812.2258803517859,
+        "centro": 1946.3220596204271,
+        "ls": 4661.988839268087,
+        "oe": 0.868304395794386,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 48,
+        "observado": 1677,
+        "li": 755.2600762148764,
+        "centro": 1891.880581431748,
+        "ls": 4736.784008769161,
+        "oe": 0.8864195850727907,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 49,
+        "observado": 1786,
+        "li": 809.8696604337299,
+        "centro": 2039.3179416755133,
+        "ls": 5132.867384921379,
+        "oe": 0.8757830073973722,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 50,
+        "observado": 1827,
+        "li": 777.3507123987043,
+        "centro": 2029.0596081642395,
+        "ls": 5293.710915082867,
+        "oe": 0.9004171157164526,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 51,
+        "observado": 1811,
+        "li": 795.2664310991108,
+        "centro": 1961.6305939133417,
+        "ls": 4836.474867360307,
+        "oe": 0.92321153922623,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      },
+      {
+        "semana": 52,
+        "observado": 1650,
+        "li": 727.6374100899308,
+        "centro": 1864.903500347254,
+        "ls": 4777.22827156023,
+        "oe": 0.8847642785231311,
+        "n": 5,
+        "estado": "Entre límite inferior y centro"
+      }
+    ],
+    "total": 118361,
+    "week53": 1922,
+    "last_week": 52,
+    "source": "Excel Datos_2016_210.xlsx a Datos_2025_210.xlsx aportados por Silvana",
+    "unit": "Registros incluidos código 210",
+    "limitations": "CONSECUTIVE no reemplaza el identificador de persona ni la depuración de episodios de 30 días del protocolo. No se certifica completitud del corte. La referencia es descriptiva y requiere validación local antes de emitir alertas."
+  },
+  "casos": [
+    {
+      "id": "C01",
+      "avatar": "👩🏽",
+      "descripcion": "32 años · docente",
+      "exantema": "2026-10-10",
+      "estado": "Confirmado",
+      "eventos": [
+        {
+          "fecha": "2026-09-22",
+          "tipo": "viaje",
+          "lugar": "Lugar de práctica A",
+          "texto": "Viaje registrado",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-09-30",
+          "tipo": "contacto",
+          "lugar": "Encuentro de práctica",
+          "texto": "Interacción documentada",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-07",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio de fiebre y tos",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-10",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio del exantema",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-11",
+          "tipo": "consulta",
+          "lugar": "Centro de salud A",
+          "texto": "Consulta y notificación",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-13",
+          "tipo": "muestra",
+          "lugar": "Centro de salud A",
+          "texto": "Toma de suero",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-15",
+          "tipo": "resultado",
+          "lugar": "Laboratorio de práctica",
+          "texto": "Resultado del ejercicio; revisar soporte",
+          "hora": ""
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "avatar": "👨🏽",
+      "descripcion": "29 años · conductor",
+      "exantema": "2026-10-23",
+      "estado": "Confirmado",
+      "eventos": [
+        {
+          "fecha": "2026-10-05",
+          "tipo": "viaje",
+          "lugar": "Lugar de práctica A",
+          "texto": "Viaje registrado",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-13",
+          "tipo": "contacto",
+          "lugar": "Encuentro de práctica",
+          "texto": "Interacción documentada",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-20",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio de fiebre y tos",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-23",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio del exantema",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-24",
+          "tipo": "consulta",
+          "lugar": "Centro de salud A",
+          "texto": "Consulta y notificación",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-26",
+          "tipo": "muestra",
+          "lugar": "Centro de salud A",
+          "texto": "Toma de suero",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-28",
+          "tipo": "resultado",
+          "lugar": "Laboratorio de práctica",
+          "texto": "Resultado del ejercicio; revisar soporte",
+          "hora": ""
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "avatar": "👧🏽",
+      "descripcion": "8 años · estudiante",
+      "exantema": "2026-10-20",
+      "estado": "En investigación",
+      "eventos": [
+        {
+          "fecha": "2026-10-02",
+          "tipo": "viaje",
+          "lugar": "Lugar de práctica A",
+          "texto": "Viaje registrado",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-10",
+          "tipo": "contacto",
+          "lugar": "Encuentro de práctica",
+          "texto": "Interacción documentada",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-17",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio de fiebre y tos",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-20",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio del exantema",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-21",
+          "tipo": "consulta",
+          "lugar": "Centro de salud A",
+          "texto": "Consulta y notificación",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-23",
+          "tipo": "muestra",
+          "lugar": "Centro de salud A",
+          "texto": "Toma de suero",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-25",
+          "tipo": "resultado",
+          "lugar": "Laboratorio de práctica",
+          "texto": "Resultado del ejercicio; revisar soporte",
+          "hora": ""
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "avatar": "👩🏾",
+      "descripcion": "40 años · comerciante",
+      "exantema": "2026-11-05",
+      "estado": "En investigación",
+      "eventos": [
+        {
+          "fecha": "2026-10-18",
+          "tipo": "viaje",
+          "lugar": "Lugar de práctica A",
+          "texto": "Viaje registrado",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-26",
+          "tipo": "contacto",
+          "lugar": "Encuentro de práctica",
+          "texto": "Interacción documentada",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-11-02",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio de fiebre y tos",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-11-05",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio del exantema",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-11-06",
+          "tipo": "consulta",
+          "lugar": "Centro de salud A",
+          "texto": "Consulta y notificación",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-11-08",
+          "tipo": "muestra",
+          "lugar": "Centro de salud A",
+          "texto": "Toma de suero",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-11-10",
+          "tipo": "resultado",
+          "lugar": "Laboratorio de práctica",
+          "texto": "Resultado del ejercicio; revisar soporte",
+          "hora": ""
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "avatar": "👴🏽",
+      "descripcion": "67 años · jubilado",
+      "exantema": "",
+      "estado": "Contacto",
+      "eventos": []
+    },
+    {
+      "id": "C06",
+      "avatar": "👶🏽",
+      "descripcion": "10 meses",
+      "exantema": "",
+      "estado": "Contacto",
+      "eventos": []
+    },
+    {
+      "id": "C07",
+      "avatar": "🧑🏻",
+      "descripcion": "23 años · estudiante",
+      "exantema": "2026-10-13",
+      "estado": "Descartado",
+      "eventos": [
+        {
+          "fecha": "2026-09-25",
+          "tipo": "viaje",
+          "lugar": "Lugar de práctica A",
+          "texto": "Viaje registrado",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-03",
+          "tipo": "contacto",
+          "lugar": "Encuentro de práctica",
+          "texto": "Interacción documentada",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-10",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio de fiebre y tos",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-13",
+          "tipo": "sintoma",
+          "lugar": "Domicilio",
+          "texto": "Inicio del exantema",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-14",
+          "tipo": "consulta",
+          "lugar": "Centro de salud A",
+          "texto": "Consulta y notificación",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-16",
+          "tipo": "muestra",
+          "lugar": "Centro de salud A",
+          "texto": "Toma de suero",
+          "hora": ""
+        },
+        {
+          "fecha": "2026-10-18",
+          "tipo": "resultado",
+          "lugar": "Laboratorio de práctica",
+          "texto": "Resultado del ejercicio; revisar soporte",
+          "hora": ""
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "avatar": "👩🏽",
+      "descripcion": "36 años · auxiliar",
+      "exantema": "",
+      "estado": "Contacto",
+      "eventos": []
+    },
+    {
+      "id": "C09",
+      "avatar": "👨🏽",
+      "descripcion": "45 años · trabajador",
+      "exantema": "",
+      "estado": "Contacto",
+      "eventos": []
+    },
+    {
+      "id": "C10",
+      "avatar": "👧🏽",
+      "descripcion": "12 años · estudiante",
+      "exantema": "",
+      "estado": "Contacto",
+      "eventos": []
+    }
+  ],
+  "contactos": [
+    {
+      "fuente": "C01",
+      "contacto": "C02",
+      "fecha": "2026-10-12",
+      "contexto": "Transporte"
+    },
+    {
+      "fuente": "C01",
+      "contacto": "C03",
+      "fecha": "2026-10-11",
+      "contexto": "Escuela"
+    },
+    {
+      "fuente": "C01",
+      "contacto": "C05",
+      "fecha": "2026-10-09",
+      "contexto": "Hogar"
+    },
+    {
+      "fuente": "C02",
+      "contacto": "C04",
+      "fecha": "2026-10-25",
+      "contexto": "Comercio"
+    },
+    {
+      "fuente": "C02",
+      "contacto": "C06",
+      "fecha": "2026-10-24",
+      "contexto": "Hogar"
+    },
+    {
+      "fuente": "C01",
+      "contacto": "C07",
+      "fecha": "2026-10-11",
+      "contexto": "Evento comunitario"
+    },
+    {
+      "fuente": "C03",
+      "contacto": "C08",
+      "fecha": "2026-10-21",
+      "contexto": "Consulta"
+    },
+    {
+      "fuente": "C04",
+      "contacto": "C09",
+      "fecha": "2026-11-03",
+      "contexto": "Trabajo"
+    },
+    {
+      "fuente": "C03",
+      "contacto": "C10",
+      "fecha": "2026-10-19",
+      "contexto": "Escuela"
+    }
+  ],
+  "schema_version": "2.0"
+}

@@ -1,0 +1,1 @@
+Carpeta para tus originales privados, fuera de la distribución docente. No se incluyen las bases SIVIGILA. El importador puede leerlas desde su ubicación original sin copiarlas. Nunca reemplaces el original ni lo agregues a un ZIP público.

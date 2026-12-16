@@ -1,0 +1,12 @@
+2026-11-13T19:09:01 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:61775/index.html?version=4&sesion=dd638b6808d278f4
+2026-11-13T19:09:05 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:61788/index.html?version=4&sesion=79ba3a7808558ceb
+2026-11-17T22:10:40 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:58232/index.html?version=4&sesion=856f7fa28367e20b
+2026-11-18T09:20:34 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:55300/index.html?version=4&sesion=60d628759e07161e
+2026-11-18T09:21:10 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:64995/index.html?version=4&sesion=1d7209c11290ee27
+2026-11-18T09:23:22 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:50452/index.html?version=4&sesion=996d9fe1fb17418d
+2026-11-18T09:23:34 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:51587/index.html?version=4&sesion=c8e59efaf32aeb56
+2026-11-18T11:37:20 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:62063/index.html?version=4&sesion=ab9418ae11be2e90
+2026-11-19T07:33:52 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:65411/index.html?version=4&sesion=a217f86bd9f31de6
+2026-11-19T07:34:11 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:55153/index.html?version=4&sesion=beb2eac47db46c37
+2026-11-19T09:57:41 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:49265/index.html?version=4&sesion=9135491147016a6f
+2026-11-19T11:56:09 Carpeta e index verificados: D:\Conferencias\AI Salud\Tableros_Silvana_Compis_v4\03_Laboratorio | http://127.0.0.1:63800/index.html?version=4&sesion=980da1e6f6bc7d4d

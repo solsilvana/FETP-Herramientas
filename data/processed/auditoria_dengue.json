@@ -1,0 +1,182 @@
+[
+  {
+    "file": "Datos_2016_210.xlsx",
+    "bytes": 63358116,
+    "rows": 100117,
+    "states": {
+      "Confirmado por laboratorio": 40931,
+      "Probable": 52164,
+      "Confirmado por Nexo Epidemiológico": 7022
+    },
+    "adjustments": {
+      "0": 72120,
+      "3": 19029,
+      "5": 6009,
+      "7": 2959
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2017_210.xlsx",
+    "bytes": 15511139,
+    "rows": 25048,
+    "states": {
+      "Confirmado por Nexo Epidemiológico": 1306,
+      "Confirmado por laboratorio": 6399,
+      "Probable": 17343
+    },
+    "adjustments": {
+      "0": 19512,
+      "3": 3131,
+      "7": 1376,
+      "5": 1029
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2018_210.xlsx",
+    "bytes": 27580489,
+    "rows": 43652,
+    "states": {
+      "Probable": 20555,
+      "Confirmado por laboratorio": 20977,
+      "Confirmado por Nexo Epidemiológico": 2120
+    },
+    "adjustments": {
+      "0": 22100,
+      "3": 11472,
+      "7": 8177,
+      "5": 1903
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2019_210.xlsx",
+    "bytes": 79694751,
+    "rows": 123641,
+    "states": {
+      "Confirmado por Nexo Epidemiológico": 12159,
+      "Confirmado por laboratorio": 61900,
+      "Probable": 49582
+    },
+    "adjustments": {
+      "7": 21712,
+      "3": 41936,
+      "0": 49023,
+      "5": 10970
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2020_210.xlsx",
+    "bytes": 49951819,
+    "rows": 76419,
+    "states": {
+      "Confirmado por laboratorio": 37731,
+      "Probable": 33856,
+      "Confirmado por Nexo Epidemiológico": 4832
+    },
+    "adjustments": {
+      "7": 3013,
+      "3": 22809,
+      "0": 46087,
+      "5": 4510
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2021_210.xlsx",
+    "bytes": 32028221,
+    "rows": 49325,
+    "states": {
+      "Confirmado por laboratorio": 31746,
+      "Probable": 15511,
+      "Confirmado por Nexo Epidemiológico": 2068
+    },
+    "adjustments": {
+      "3": 20745,
+      "0": 24774,
+      "7": 1937,
+      "5": 1869
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2022_210.xlsx",
+    "bytes": 42904894,
+    "rows": 65691,
+    "states": {
+      "Confirmado por laboratorio": 47702,
+      "Probable": 15756,
+      "Confirmado por Nexo Epidemiológico": 2233
+    },
+    "adjustments": {
+      "0": 30701,
+      "3": 30283,
+      "5": 2092,
+      "7": 2615
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2023_210.xlsx",
+    "bytes": 81984060,
+    "rows": 126411,
+    "states": {
+      "Confirmado por Nexo Epidemiológico": 10539,
+      "Confirmado por laboratorio": 90362,
+      "Probable": 25510
+    },
+    "adjustments": {
+      "5": 10163,
+      "0": 61128,
+      "3": 42023,
+      "7": 13097
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2024_210.xlsx",
+    "bytes": 200825056,
+    "rows": 309627,
+    "states": {
+      "Probable": 72516,
+      "Confirmado por laboratorio": 227143,
+      "Confirmado por Nexo Epidemiológico": 9968
+    },
+    "adjustments": {
+      "0": 172910,
+      "3": 110832,
+      "7": 17243,
+      "5": 8642
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  },
+  {
+    "file": "Datos_2025_210.xlsx",
+    "bytes": 78631203,
+    "rows": 120564,
+    "states": {
+      "Confirmado por laboratorio": 85842,
+      "Probable": 30074,
+      "Confirmado por Nexo Epidemiológico": 4648
+    },
+    "adjustments": {
+      "0": 65194,
+      "3": 42830,
+      "5": 4273,
+      "7": 8267
+    },
+    "duplicate_keys": 0,
+    "invalid_time_rows": 0
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "total": {
+    "170": 1037727
+  },
+  "archivos": [
+    {
+      "archivo": "Datos_2016_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 100042
+      }
+    },
+    {
+      "archivo": "Datos_2017_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 24999
+      }
+    },
+    {
+      "archivo": "Datos_2018_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 43257
+      }
+    },
+    {
+      "archivo": "Datos_2019_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 122992
+      }
+    },
+    {
+      "archivo": "Datos_2020_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 76220
+      }
+    },
+    {
+      "archivo": "Datos_2021_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 49174
+      }
+    },
+    {
+      "archivo": "Datos_2022_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 65428
+      }
+    },
+    {
+      "archivo": "Datos_2023_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 126166
+      }
+    },
+    {
+      "archivo": "Datos_2024_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 309166
+      }
+    },
+    {
+      "archivo": "Datos_2025_210.xlsx",
+      "paises_en_departamentos_reconocidos": {
+        "170": 120283
+      }
+    }
+  ]
+}
